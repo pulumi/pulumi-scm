@@ -33,12 +33,10 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["allDeviceNames"] = .Select(d =&gt; 
-        ///         {
+        ///         ["allDeviceNames"] = .Select(d =&gt; {
         ///             return d.Name;
         ///         }).ToList(),
-        ///         ["deviceDetails"] = .Select(d =&gt; 
-        ///         {
+        ///         ["deviceDetails"] = .Select(d =&gt; {
         ///             return 
         ///             {
         ///                 { "id", d.Id },
@@ -79,12 +77,10 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["allDeviceNames"] = .Select(d =&gt; 
-        ///         {
+        ///         ["allDeviceNames"] = .Select(d =&gt; {
         ///             return d.Name;
         ///         }).ToList(),
-        ///         ["deviceDetails"] = .Select(d =&gt; 
-        ///         {
+        ///         ["deviceDetails"] = .Select(d =&gt; {
         ///             return 
         ///             {
         ///                 { "id", d.Id },
@@ -125,12 +121,10 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["allDeviceNames"] = .Select(d =&gt; 
-        ///         {
+        ///         ["allDeviceNames"] = .Select(d =&gt; {
         ///             return d.Name;
         ///         }).ToList(),
-        ///         ["deviceDetails"] = .Select(d =&gt; 
-        ///         {
+        ///         ["deviceDetails"] = .Select(d =&gt; {
         ///             return 
         ///             {
         ///                 { "id", d.Id },

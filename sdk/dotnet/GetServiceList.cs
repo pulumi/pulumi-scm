@@ -40,11 +40,9 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["allSharedServicesMap"] = .ToDictionary(item =&gt; {
-        ///             var svc = item.Value;
+        ///         ["allSharedServicesMap"] = .ToDictionary(svc =&gt; {
         ///             return svc.Name;
-        ///         }, item =&gt; {
-        ///             var svc = item.Value;
+        ///         }, svc =&gt; {
         ///             return svc;
         ///         }),
         ///         ["paginatedServicesList"] = paginatedServices.Apply(getServiceListResult =&gt; getServiceListResult.Datas),
@@ -90,11 +88,9 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["allSharedServicesMap"] = .ToDictionary(item =&gt; {
-        ///             var svc = item.Value;
+        ///         ["allSharedServicesMap"] = .ToDictionary(svc =&gt; {
         ///             return svc.Name;
-        ///         }, item =&gt; {
-        ///             var svc = item.Value;
+        ///         }, svc =&gt; {
         ///             return svc;
         ///         }),
         ///         ["paginatedServicesList"] = paginatedServices.Apply(getServiceListResult =&gt; getServiceListResult.Datas),
@@ -140,11 +136,9 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["allSharedServicesMap"] = .ToDictionary(item =&gt; {
-        ///             var svc = item.Value;
+        ///         ["allSharedServicesMap"] = .ToDictionary(svc =&gt; {
         ///             return svc.Name;
-        ///         }, item =&gt; {
-        ///             var svc = item.Value;
+        ///         }, svc =&gt; {
         ///             return svc;
         ///         }),
         ///         ["paginatedServicesList"] = paginatedServices.Apply(getServiceListResult =&gt; getServiceListResult.Datas),

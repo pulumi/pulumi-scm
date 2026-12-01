@@ -33,10 +33,8 @@ namespace Pulumi.Scm
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
         ///         ["globalprotectMatchListListResults"] = .ToDictionary(item =&gt; {
-        ///             var item = item.Value;
         ///             return item.Id;
         ///         }, item =&gt; {
-        ///             var item = item.Value;
         ///             return 
         ///             {
         ///                 { "name", item.Name },
@@ -72,10 +70,8 @@ namespace Pulumi.Scm
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
         ///         ["globalprotectMatchListListResults"] = .ToDictionary(item =&gt; {
-        ///             var item = item.Value;
         ///             return item.Id;
         ///         }, item =&gt; {
-        ///             var item = item.Value;
         ///             return 
         ///             {
         ///                 { "name", item.Name },
@@ -111,10 +107,8 @@ namespace Pulumi.Scm
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
         ///         ["globalprotectMatchListListResults"] = .ToDictionary(item =&gt; {
-        ///             var item = item.Value;
         ///             return item.Id;
         ///         }, item =&gt; {
-        ///             var item = item.Value;
         ///             return 
         ///             {
         ///                 { "name", item.Name },

@@ -40,18 +40,14 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["dugResultsFromList"] = .ToDictionary(item =&gt; {
-        ///             var group = item.Value;
+        ///         ["dugResultsFromList"] = .ToDictionary(group =&gt; {
         ///             return @group.Id;
-        ///         }, item =&gt; {
-        ///             var group = item.Value;
+        ///         }, group =&gt; {
         ///             return @group;
         ///         }),
-        ///         ["paginatedDugs"] = .ToDictionary(item =&gt; {
-        ///             var group = item.Value;
+        ///         ["paginatedDugs"] = .ToDictionary(group =&gt; {
         ///             return @group.Id;
-        ///         }, item =&gt; {
-        ///             var group = item.Value;
+        ///         }, group =&gt; {
         ///             return @group;
         ///         }),
         ///         ["paginationDugsDetails"] = new Dictionary&lt;string, object?&gt;
@@ -95,18 +91,14 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["dugResultsFromList"] = .ToDictionary(item =&gt; {
-        ///             var group = item.Value;
+        ///         ["dugResultsFromList"] = .ToDictionary(group =&gt; {
         ///             return @group.Id;
-        ///         }, item =&gt; {
-        ///             var group = item.Value;
+        ///         }, group =&gt; {
         ///             return @group;
         ///         }),
-        ///         ["paginatedDugs"] = .ToDictionary(item =&gt; {
-        ///             var group = item.Value;
+        ///         ["paginatedDugs"] = .ToDictionary(group =&gt; {
         ///             return @group.Id;
-        ///         }, item =&gt; {
-        ///             var group = item.Value;
+        ///         }, group =&gt; {
         ///             return @group;
         ///         }),
         ///         ["paginationDugsDetails"] = new Dictionary&lt;string, object?&gt;
@@ -150,18 +142,14 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["dugResultsFromList"] = .ToDictionary(item =&gt; {
-        ///             var group = item.Value;
+        ///         ["dugResultsFromList"] = .ToDictionary(group =&gt; {
         ///             return @group.Id;
-        ///         }, item =&gt; {
-        ///             var group = item.Value;
+        ///         }, group =&gt; {
         ///             return @group;
         ///         }),
-        ///         ["paginatedDugs"] = .ToDictionary(item =&gt; {
-        ///             var group = item.Value;
+        ///         ["paginatedDugs"] = .ToDictionary(group =&gt; {
         ///             return @group.Id;
-        ///         }, item =&gt; {
-        ///             var group = item.Value;
+        ///         }, group =&gt; {
         ///             return @group;
         ///         }),
         ///         ["paginationDugsDetails"] = new Dictionary&lt;string, object?&gt;

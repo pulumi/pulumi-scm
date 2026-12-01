@@ -32,11 +32,9 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["scmBgpRouteMapList"] = .ToDictionary(item =&gt; {
-        ///             var routeMap = item.Value;
+        ///         ["scmBgpRouteMapList"] = .ToDictionary(routeMap =&gt; {
         ///             return routeMap.Id;
-        ///         }, item =&gt; {
-        ///             var routeMap = item.Value;
+        ///         }, routeMap =&gt; {
         ///             return routeMap;
         ///         }),
         ///     };
@@ -67,11 +65,9 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["scmBgpRouteMapList"] = .ToDictionary(item =&gt; {
-        ///             var routeMap = item.Value;
+        ///         ["scmBgpRouteMapList"] = .ToDictionary(routeMap =&gt; {
         ///             return routeMap.Id;
-        ///         }, item =&gt; {
-        ///             var routeMap = item.Value;
+        ///         }, routeMap =&gt; {
         ///             return routeMap;
         ///         }),
         ///     };
@@ -102,11 +98,9 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["scmBgpRouteMapList"] = .ToDictionary(item =&gt; {
-        ///             var routeMap = item.Value;
+        ///         ["scmBgpRouteMapList"] = .ToDictionary(routeMap =&gt; {
         ///             return routeMap.Id;
-        ///         }, item =&gt; {
-        ///             var routeMap = item.Value;
+        ///         }, routeMap =&gt; {
         ///             return routeMap;
         ///         }),
         ///     };

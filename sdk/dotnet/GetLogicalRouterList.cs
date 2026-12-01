@@ -33,11 +33,9 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["scmLogicalRouterList"] = .ToDictionary(item =&gt; {
-        ///             var router = item.Value;
+        ///         ["scmLogicalRouterList"] = .ToDictionary(router =&gt; {
         ///             return router.Name;
-        ///         }, item =&gt; {
-        ///             var router = item.Value;
+        ///         }, router =&gt; {
         ///             return router;
         ///         }),
         ///     };
@@ -69,11 +67,9 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["scmLogicalRouterList"] = .ToDictionary(item =&gt; {
-        ///             var router = item.Value;
+        ///         ["scmLogicalRouterList"] = .ToDictionary(router =&gt; {
         ///             return router.Name;
-        ///         }, item =&gt; {
-        ///             var router = item.Value;
+        ///         }, router =&gt; {
         ///             return router;
         ///         }),
         ///     };
@@ -105,11 +101,9 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["scmLogicalRouterList"] = .ToDictionary(item =&gt; {
-        ///             var router = item.Value;
+        ///         ["scmLogicalRouterList"] = .ToDictionary(router =&gt; {
         ///             return router.Name;
-        ///         }, item =&gt; {
-        ///             var router = item.Value;
+        ///         }, router =&gt; {
         ///             return router;
         ///         }),
         ///     };

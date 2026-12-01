@@ -41,18 +41,14 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["forwardingProfileRegionalAndCustomProxyDataSourceResultsFromList"] = .ToDictionary(item =&gt; {
-        ///             var proxy = item.Value;
+        ///         ["forwardingProfileRegionalAndCustomProxyDataSourceResultsFromList"] = .ToDictionary(proxy =&gt; {
         ///             return proxy.Id;
-        ///         }, item =&gt; {
-        ///             var proxy = item.Value;
+        ///         }, proxy =&gt; {
         ///             return proxy;
         ///         }),
-        ///         ["paginatedProxies"] = .ToDictionary(item =&gt; {
-        ///             var proxy = item.Value;
+        ///         ["paginatedProxies"] = .ToDictionary(proxy =&gt; {
         ///             return proxy.Id;
-        ///         }, item =&gt; {
-        ///             var proxy = item.Value;
+        ///         }, proxy =&gt; {
         ///             return proxy;
         ///         }),
         ///         ["paginationProxiesDetails"] = new Dictionary&lt;string, object?&gt;
@@ -97,18 +93,14 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["forwardingProfileRegionalAndCustomProxyDataSourceResultsFromList"] = .ToDictionary(item =&gt; {
-        ///             var proxy = item.Value;
+        ///         ["forwardingProfileRegionalAndCustomProxyDataSourceResultsFromList"] = .ToDictionary(proxy =&gt; {
         ///             return proxy.Id;
-        ///         }, item =&gt; {
-        ///             var proxy = item.Value;
+        ///         }, proxy =&gt; {
         ///             return proxy;
         ///         }),
-        ///         ["paginatedProxies"] = .ToDictionary(item =&gt; {
-        ///             var proxy = item.Value;
+        ///         ["paginatedProxies"] = .ToDictionary(proxy =&gt; {
         ///             return proxy.Id;
-        ///         }, item =&gt; {
-        ///             var proxy = item.Value;
+        ///         }, proxy =&gt; {
         ///             return proxy;
         ///         }),
         ///         ["paginationProxiesDetails"] = new Dictionary&lt;string, object?&gt;
@@ -153,18 +145,14 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["forwardingProfileRegionalAndCustomProxyDataSourceResultsFromList"] = .ToDictionary(item =&gt; {
-        ///             var proxy = item.Value;
+        ///         ["forwardingProfileRegionalAndCustomProxyDataSourceResultsFromList"] = .ToDictionary(proxy =&gt; {
         ///             return proxy.Id;
-        ///         }, item =&gt; {
-        ///             var proxy = item.Value;
+        ///         }, proxy =&gt; {
         ///             return proxy;
         ///         }),
-        ///         ["paginatedProxies"] = .ToDictionary(item =&gt; {
-        ///             var proxy = item.Value;
+        ///         ["paginatedProxies"] = .ToDictionary(proxy =&gt; {
         ///             return proxy.Id;
-        ///         }, item =&gt; {
-        ///             var proxy = item.Value;
+        ///         }, proxy =&gt; {
         ///             return proxy;
         ///         }),
         ///         ["paginationProxiesDetails"] = new Dictionary&lt;string, object?&gt;

@@ -32,11 +32,9 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["scmZoneList"] = .ToDictionary(item =&gt; {
-        ///             var zone = item.Value;
+        ///         ["scmZoneList"] = .ToDictionary(zone =&gt; {
         ///             return zone.Name;
-        ///         }, item =&gt; {
-        ///             var zone = item.Value;
+        ///         }, zone =&gt; {
         ///             return zone;
         ///         }),
         ///     };
@@ -67,11 +65,9 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["scmZoneList"] = .ToDictionary(item =&gt; {
-        ///             var zone = item.Value;
+        ///         ["scmZoneList"] = .ToDictionary(zone =&gt; {
         ///             return zone.Name;
-        ///         }, item =&gt; {
-        ///             var zone = item.Value;
+        ///         }, zone =&gt; {
         ///             return zone;
         ///         }),
         ///     };
@@ -102,11 +98,9 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["scmZoneList"] = .ToDictionary(item =&gt; {
-        ///             var zone = item.Value;
+        ///         ["scmZoneList"] = .ToDictionary(zone =&gt; {
         ///             return zone.Name;
-        ///         }, item =&gt; {
-        ///             var zone = item.Value;
+        ///         }, zone =&gt; {
         ///             return zone;
         ///         }),
         ///     };

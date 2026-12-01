@@ -41,18 +41,14 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["addressGroupsDataSourceResultsFromList"] = .ToDictionary(item =&gt; {
-        ///             var addr = item.Value;
+        ///         ["addressGroupsDataSourceResultsFromList"] = .ToDictionary(addr =&gt; {
         ///             return addr.Id;
-        ///         }, item =&gt; {
-        ///             var addr = item.Value;
+        ///         }, addr =&gt; {
         ///             return addr;
         ///         }),
-        ///         ["paginatedAddressGroups"] = .ToDictionary(item =&gt; {
-        ///             var addr = item.Value;
+        ///         ["paginatedAddressGroups"] = .ToDictionary(addr =&gt; {
         ///             return addr.Id;
-        ///         }, item =&gt; {
-        ///             var addr = item.Value;
+        ///         }, addr =&gt; {
         ///             return addr;
         ///         }),
         ///         ["paginationAddressGroupsDetails"] = new Dictionary&lt;string, object?&gt;
@@ -97,18 +93,14 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["addressGroupsDataSourceResultsFromList"] = .ToDictionary(item =&gt; {
-        ///             var addr = item.Value;
+        ///         ["addressGroupsDataSourceResultsFromList"] = .ToDictionary(addr =&gt; {
         ///             return addr.Id;
-        ///         }, item =&gt; {
-        ///             var addr = item.Value;
+        ///         }, addr =&gt; {
         ///             return addr;
         ///         }),
-        ///         ["paginatedAddressGroups"] = .ToDictionary(item =&gt; {
-        ///             var addr = item.Value;
+        ///         ["paginatedAddressGroups"] = .ToDictionary(addr =&gt; {
         ///             return addr.Id;
-        ///         }, item =&gt; {
-        ///             var addr = item.Value;
+        ///         }, addr =&gt; {
         ///             return addr;
         ///         }),
         ///         ["paginationAddressGroupsDetails"] = new Dictionary&lt;string, object?&gt;
@@ -153,18 +145,14 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["addressGroupsDataSourceResultsFromList"] = .ToDictionary(item =&gt; {
-        ///             var addr = item.Value;
+        ///         ["addressGroupsDataSourceResultsFromList"] = .ToDictionary(addr =&gt; {
         ///             return addr.Id;
-        ///         }, item =&gt; {
-        ///             var addr = item.Value;
+        ///         }, addr =&gt; {
         ///             return addr;
         ///         }),
-        ///         ["paginatedAddressGroups"] = .ToDictionary(item =&gt; {
-        ///             var addr = item.Value;
+        ///         ["paginatedAddressGroups"] = .ToDictionary(addr =&gt; {
         ///             return addr.Id;
-        ///         }, item =&gt; {
-        ///             var addr = item.Value;
+        ///         }, addr =&gt; {
         ///             return addr;
         ///         }),
         ///         ["paginationAddressGroupsDetails"] = new Dictionary&lt;string, object?&gt;

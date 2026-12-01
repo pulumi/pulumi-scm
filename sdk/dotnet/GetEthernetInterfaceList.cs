@@ -32,11 +32,9 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["scmEthernetInterfaceList"] = .ToDictionary(item =&gt; {
-        ///             var interface = item.Value;
+        ///         ["scmEthernetInterfaceList"] = .ToDictionary(interface =&gt; {
         ///             return @interface.Name;
-        ///         }, item =&gt; {
-        ///             var interface = item.Value;
+        ///         }, interface =&gt; {
         ///             return @interface;
         ///         }),
         ///     };
@@ -67,11 +65,9 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["scmEthernetInterfaceList"] = .ToDictionary(item =&gt; {
-        ///             var interface = item.Value;
+        ///         ["scmEthernetInterfaceList"] = .ToDictionary(interface =&gt; {
         ///             return @interface.Name;
-        ///         }, item =&gt; {
-        ///             var interface = item.Value;
+        ///         }, interface =&gt; {
         ///             return @interface;
         ///         }),
         ///     };
@@ -102,11 +98,9 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["scmEthernetInterfaceList"] = .ToDictionary(item =&gt; {
-        ///             var interface = item.Value;
+        ///         ["scmEthernetInterfaceList"] = .ToDictionary(interface =&gt; {
         ///             return @interface.Name;
-        ///         }, item =&gt; {
-        ///             var interface = item.Value;
+        ///         }, interface =&gt; {
         ///             return @interface;
         ///         }),
         ///     };
