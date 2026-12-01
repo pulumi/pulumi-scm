@@ -35,8 +35,7 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["scmLdapServerProfileListAllSharedFiltered"] = .Select(profile =&gt; 
-        ///         {
+        ///         ["scmLdapServerProfileListAllSharedFiltered"] = .Select(profile =&gt; {
         ///             return 
         ///             {
         ///                 { "id", profile.Id },
@@ -76,8 +75,7 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["scmLdapServerProfileListAllSharedFiltered"] = .Select(profile =&gt; 
-        ///         {
+        ///         ["scmLdapServerProfileListAllSharedFiltered"] = .Select(profile =&gt; {
         ///             return 
         ///             {
         ///                 { "id", profile.Id },
@@ -117,8 +115,7 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["scmLdapServerProfileListAllSharedFiltered"] = .Select(profile =&gt; 
-        ///         {
+        ///         ["scmLdapServerProfileListAllSharedFiltered"] = .Select(profile =&gt; {
         ///             return 
         ///             {
         ///                 { "id", profile.Id },

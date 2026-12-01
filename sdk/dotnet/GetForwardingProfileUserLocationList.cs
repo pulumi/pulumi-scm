@@ -41,18 +41,14 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["forwardingProfileUserLocationDataSourceResultsFromList"] = .ToDictionary(item =&gt; {
-        ///             var loc = item.Value;
+        ///         ["forwardingProfileUserLocationDataSourceResultsFromList"] = .ToDictionary(loc =&gt; {
         ///             return loc.Id;
-        ///         }, item =&gt; {
-        ///             var loc = item.Value;
+        ///         }, loc =&gt; {
         ///             return loc;
         ///         }),
-        ///         ["paginatedUserLocations"] = .ToDictionary(item =&gt; {
-        ///             var loc = item.Value;
+        ///         ["paginatedUserLocations"] = .ToDictionary(loc =&gt; {
         ///             return loc.Id;
-        ///         }, item =&gt; {
-        ///             var loc = item.Value;
+        ///         }, loc =&gt; {
         ///             return loc;
         ///         }),
         ///         ["paginationUserLocationsDetails"] = new Dictionary&lt;string, object?&gt;
@@ -97,18 +93,14 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["forwardingProfileUserLocationDataSourceResultsFromList"] = .ToDictionary(item =&gt; {
-        ///             var loc = item.Value;
+        ///         ["forwardingProfileUserLocationDataSourceResultsFromList"] = .ToDictionary(loc =&gt; {
         ///             return loc.Id;
-        ///         }, item =&gt; {
-        ///             var loc = item.Value;
+        ///         }, loc =&gt; {
         ///             return loc;
         ///         }),
-        ///         ["paginatedUserLocations"] = .ToDictionary(item =&gt; {
-        ///             var loc = item.Value;
+        ///         ["paginatedUserLocations"] = .ToDictionary(loc =&gt; {
         ///             return loc.Id;
-        ///         }, item =&gt; {
-        ///             var loc = item.Value;
+        ///         }, loc =&gt; {
         ///             return loc;
         ///         }),
         ///         ["paginationUserLocationsDetails"] = new Dictionary&lt;string, object?&gt;
@@ -153,18 +145,14 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["forwardingProfileUserLocationDataSourceResultsFromList"] = .ToDictionary(item =&gt; {
-        ///             var loc = item.Value;
+        ///         ["forwardingProfileUserLocationDataSourceResultsFromList"] = .ToDictionary(loc =&gt; {
         ///             return loc.Id;
-        ///         }, item =&gt; {
-        ///             var loc = item.Value;
+        ///         }, loc =&gt; {
         ///             return loc;
         ///         }),
-        ///         ["paginatedUserLocations"] = .ToDictionary(item =&gt; {
-        ///             var loc = item.Value;
+        ///         ["paginatedUserLocations"] = .ToDictionary(loc =&gt; {
         ///             return loc.Id;
-        ///         }, item =&gt; {
-        ///             var loc = item.Value;
+        ///         }, loc =&gt; {
         ///             return loc;
         ///         }),
         ///         ["paginationUserLocationsDetails"] = new Dictionary&lt;string, object?&gt;

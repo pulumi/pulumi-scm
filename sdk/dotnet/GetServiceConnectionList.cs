@@ -38,8 +38,7 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["listOfAllConnectionNames"] = .Select(conn =&gt; 
-        ///         {
+        ///         ["listOfAllConnectionNames"] = .Select(conn =&gt; {
         ///             return conn.Name;
         ///         }).ToList(),
         ///         ["totalConnectionsCount"] = allConnectionsInFolder.Apply(getServiceConnectionListResult =&gt; getServiceConnectionListResult.Datas).Length,
@@ -77,8 +76,7 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["listOfAllConnectionNames"] = .Select(conn =&gt; 
-        ///         {
+        ///         ["listOfAllConnectionNames"] = .Select(conn =&gt; {
         ///             return conn.Name;
         ///         }).ToList(),
         ///         ["totalConnectionsCount"] = allConnectionsInFolder.Apply(getServiceConnectionListResult =&gt; getServiceConnectionListResult.Datas).Length,
@@ -116,8 +114,7 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["listOfAllConnectionNames"] = .Select(conn =&gt; 
-        ///         {
+        ///         ["listOfAllConnectionNames"] = .Select(conn =&gt; {
         ///             return conn.Name;
         ///         }).ToList(),
         ///         ["totalConnectionsCount"] = allConnectionsInFolder.Apply(getServiceConnectionListResult =&gt; getServiceConnectionListResult.Datas).Length,

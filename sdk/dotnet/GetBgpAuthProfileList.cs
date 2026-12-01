@@ -32,11 +32,9 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["scmBgpAuthProfileList"] = .ToDictionary(item =&gt; {
-        ///             var profile = item.Value;
+        ///         ["scmBgpAuthProfileList"] = .ToDictionary(profile =&gt; {
         ///             return profile.Id;
-        ///         }, item =&gt; {
-        ///             var profile = item.Value;
+        ///         }, profile =&gt; {
         ///             return profile;
         ///         }),
         ///     };
@@ -67,11 +65,9 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["scmBgpAuthProfileList"] = .ToDictionary(item =&gt; {
-        ///             var profile = item.Value;
+        ///         ["scmBgpAuthProfileList"] = .ToDictionary(profile =&gt; {
         ///             return profile.Id;
-        ///         }, item =&gt; {
-        ///             var profile = item.Value;
+        ///         }, profile =&gt; {
         ///             return profile;
         ///         }),
         ///     };
@@ -102,11 +98,9 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["scmBgpAuthProfileList"] = .ToDictionary(item =&gt; {
-        ///             var profile = item.Value;
+        ///         ["scmBgpAuthProfileList"] = .ToDictionary(profile =&gt; {
         ///             return profile.Id;
-        ///         }, item =&gt; {
-        ///             var profile = item.Value;
+        ///         }, profile =&gt; {
         ///             return profile;
         ///         }),
         ///     };

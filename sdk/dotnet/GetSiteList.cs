@@ -32,8 +32,7 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["listOfAllConnectionNames"] = .Select(conn =&gt; 
-        ///         {
+        ///         ["listOfAllConnectionNames"] = .Select(conn =&gt; {
         ///             return conn.Name;
         ///         }).ToList(),
         ///         ["totalConnectionsCount"] = allSites.Apply(getSiteListResult =&gt; getSiteListResult.Datas).Length,
@@ -65,8 +64,7 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["listOfAllConnectionNames"] = .Select(conn =&gt; 
-        ///         {
+        ///         ["listOfAllConnectionNames"] = .Select(conn =&gt; {
         ///             return conn.Name;
         ///         }).ToList(),
         ///         ["totalConnectionsCount"] = allSites.Apply(getSiteListResult =&gt; getSiteListResult.Datas).Length,
@@ -98,8 +96,7 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["listOfAllConnectionNames"] = .Select(conn =&gt; 
-        ///         {
+        ///         ["listOfAllConnectionNames"] = .Select(conn =&gt; {
         ///             return conn.Name;
         ///         }).ToList(),
         ///         ["totalConnectionsCount"] = allSites.Apply(getSiteListResult =&gt; getSiteListResult.Datas).Length,

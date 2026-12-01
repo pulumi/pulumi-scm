@@ -33,8 +33,7 @@ namespace Pulumi.Scm
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
         ///         ["profileDataSourceResults"] = scmTacacsServerProfiles.Apply(getTacacsServerProfileListResult =&gt; getTacacsServerProfileListResult.Datas),
-        ///         ["profileNames"] = .Select(profile =&gt; 
-        ///         {
+        ///         ["profileNames"] = .Select(profile =&gt; {
         ///             return profile.Name;
         ///         }).ToList(),
         ///     };
@@ -66,8 +65,7 @@ namespace Pulumi.Scm
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
         ///         ["profileDataSourceResults"] = scmTacacsServerProfiles.Apply(getTacacsServerProfileListResult =&gt; getTacacsServerProfileListResult.Datas),
-        ///         ["profileNames"] = .Select(profile =&gt; 
-        ///         {
+        ///         ["profileNames"] = .Select(profile =&gt; {
         ///             return profile.Name;
         ///         }).ToList(),
         ///     };
@@ -99,8 +97,7 @@ namespace Pulumi.Scm
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
         ///         ["profileDataSourceResults"] = scmTacacsServerProfiles.Apply(getTacacsServerProfileListResult =&gt; getTacacsServerProfileListResult.Datas),
-        ///         ["profileNames"] = .Select(profile =&gt; 
-        ///         {
+        ///         ["profileNames"] = .Select(profile =&gt; {
         ///             return profile.Name;
         ///         }).ToList(),
         ///     };

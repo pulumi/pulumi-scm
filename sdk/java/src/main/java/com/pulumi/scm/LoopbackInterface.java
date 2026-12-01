@@ -80,42 +80,43 @@ import javax.annotation.Nullable;
  *             .folder("ngfw-shared")
  *             .defaultValue("loopback.123")
  *             .ips(LoopbackInterfaceIpArgs.builder()
- * %!v(PANIC=Format method: interface conversion: model.Expression is *model.TemplateExpression, not *model.LiteralValueExpression))
- *                 .build());
+ *                 .name("198.18.1.2/32")
+ *                 .build())
+ *             .build());
  * 
- *             //
- *             // Creates an ip subnet variable used in the subsequent example
- *             //
- *             var scmIpv6Prefix = new Variable("scmIpv6Prefix", VariableArgs.builder()
- *                 .folder("ngfw-shared")
- *                 .name("$scm_ipv6_prefix")
- *                 .description("Managed by Pulumi")
- *                 .type("ip-netmask")
- *                 .value("2001:0db8:abcd:0001::/64")
- *                 .build());
+ *         //
+ *         // Creates an ip subnet variable used in the subsequent example
+ *         //
+ *         var scmIpv6Prefix = new Variable("scmIpv6Prefix", VariableArgs.builder()
+ *             .folder("ngfw-shared")
+ *             .name("$scm_ipv6_prefix")
+ *             .description("Managed by Pulumi")
+ *             .type("ip-netmask")
+ *             .value("2001:0db8:abcd:0001::/64")
+ *             .build());
  * 
- *             //
- *             // Creates a loopback interface with ipv6 address, with default value loopback.321
- *             //
- *             var scmLoopbackIntf3 = new LoopbackInterface("scmLoopbackIntf3", LoopbackInterfaceArgs.builder()
- *                 .name("$scm_loopback_intf3")
- *                 .comment("Managed by Pulumi")
- *                 .folder("ngfw-shared")
- *                 .defaultValue("loopback.321")
- *                 .ipv6(LoopbackInterfaceIpv6Args.builder()
- *                     .enabled(true)
- *                     .interfaceId("EUI-64")
- *                     .addresses(LoopbackInterfaceIpv6AddressArgs.builder()
- *                         .name("$scm_ipv6_prefix")
- *                         .prefix(LoopbackInterfaceIpv6AddressPrefixArgs.builder()
- *                             .build())
+ *         //
+ *         // Creates a loopback interface with ipv6 address, with default value loopback.321
+ *         //
+ *         var scmLoopbackIntf3 = new LoopbackInterface("scmLoopbackIntf3", LoopbackInterfaceArgs.builder()
+ *             .name("$scm_loopback_intf3")
+ *             .comment("Managed by Pulumi")
+ *             .folder("ngfw-shared")
+ *             .defaultValue("loopback.321")
+ *             .ipv6(LoopbackInterfaceIpv6Args.builder()
+ *                 .enabled(true)
+ *                 .interfaceId("EUI-64")
+ *                 .addresses(LoopbackInterfaceIpv6AddressArgs.builder()
+ *                     .name("$scm_ipv6_prefix")
+ *                     .prefix(LoopbackInterfaceIpv6AddressPrefixArgs.builder()
  *                         .build())
  *                     .build())
- *                 .build(), CustomResourceOptions.builder()
- *                     .dependsOn(scmIpv6Prefix)
- *                     .build());
+ *                 .build())
+ *             .build(), CustomResourceOptions.builder()
+ *                 .dependsOn(scmIpv6Prefix)
+ *                 .build());
  * 
- *         }
+ *     }
  * }
  * }
  * </pre>

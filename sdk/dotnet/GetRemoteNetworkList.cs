@@ -35,8 +35,7 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["remoteNetworkList"] = .Select(network =&gt; 
-        ///         {
+        ///         ["remoteNetworkList"] = .Select(network =&gt; {
         ///             return network.Name;
         ///         }).ToList(),
         ///     };
@@ -70,8 +69,7 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["remoteNetworkList"] = .Select(network =&gt; 
-        ///         {
+        ///         ["remoteNetworkList"] = .Select(network =&gt; {
         ///             return network.Name;
         ///         }).ToList(),
         ///     };
@@ -105,8 +103,7 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["remoteNetworkList"] = .Select(network =&gt; 
-        ///         {
+        ///         ["remoteNetworkList"] = .Select(network =&gt; {
         ///             return network.Name;
         ///         }).ToList(),
         ///     };

@@ -38,8 +38,7 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["listOfAllGroupNames"] = .Select(group =&gt; 
-        ///         {
+        ///         ["listOfAllGroupNames"] = .Select(group =&gt; {
         ///             return @group.Name;
         ///         }).ToList(),
         ///         ["totalGroupsCount"] = allGroupsInFolder.Apply(getServiceConnectionGroupListResult =&gt; getServiceConnectionGroupListResult.Datas).Length,
@@ -77,8 +76,7 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["listOfAllGroupNames"] = .Select(group =&gt; 
-        ///         {
+        ///         ["listOfAllGroupNames"] = .Select(group =&gt; {
         ///             return @group.Name;
         ///         }).ToList(),
         ///         ["totalGroupsCount"] = allGroupsInFolder.Apply(getServiceConnectionGroupListResult =&gt; getServiceConnectionGroupListResult.Datas).Length,
@@ -116,8 +114,7 @@ namespace Pulumi.Scm
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["listOfAllGroupNames"] = .Select(group =&gt; 
-        ///         {
+        ///         ["listOfAllGroupNames"] = .Select(group =&gt; {
         ///             return @group.Name;
         ///         }).ToList(),
         ///         ["totalGroupsCount"] = allGroupsInFolder.Apply(getServiceConnectionGroupListResult =&gt; getServiceConnectionGroupListResult.Datas).Length,
