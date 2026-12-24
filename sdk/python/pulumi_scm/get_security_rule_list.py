@@ -214,13 +214,13 @@ def get_security_rule_list(device: Optional[_builtins.str] = None,
         snippet=pulumi.get(__ret__, 'snippet'),
         tfid=pulumi.get(__ret__, 'tfid'),
         total=pulumi.get(__ret__, 'total'))
-def get_security_rule_list_output(device: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                  folder: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                  limit: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
-                                  name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                  offset: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
+def get_security_rule_list_output(device: pulumi.Input[Optional[_builtins.str]] = None,
+                                  folder: pulumi.Input[Optional[_builtins.str]] = None,
+                                  limit: pulumi.Input[Optional[_builtins.int]] = None,
+                                  name: pulumi.Input[Optional[_builtins.str]] = None,
+                                  offset: pulumi.Input[Optional[_builtins.int]] = None,
                                   position: pulumi.Input[Optional[_builtins.str]] = None,
-                                  snippet: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                  snippet: pulumi.Input[Optional[_builtins.str]] = None,
                                   opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetSecurityRuleListResult]:
     """
     Retrieves a listing of config items.

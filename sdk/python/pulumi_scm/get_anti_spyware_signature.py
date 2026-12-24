@@ -287,10 +287,10 @@ def get_anti_spyware_signature(device: Optional[_builtins.str] = None,
         threat_id=pulumi.get(__ret__, 'threat_id'),
         threatname=pulumi.get(__ret__, 'threatname'),
         vendors=pulumi.get(__ret__, 'vendors'))
-def get_anti_spyware_signature_output(device: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                      folder: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_anti_spyware_signature_output(device: pulumi.Input[Optional[_builtins.str]] = None,
+                                      folder: pulumi.Input[Optional[_builtins.str]] = None,
                                       id: pulumi.Input[Optional[_builtins.str]] = None,
-                                      snippet: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                      snippet: pulumi.Input[Optional[_builtins.str]] = None,
                                       opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetAntiSpywareSignatureResult]:
     """
     AntiSpywareSignature data source

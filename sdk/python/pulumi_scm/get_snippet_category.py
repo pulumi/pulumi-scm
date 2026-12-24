@@ -433,7 +433,7 @@ def get_snippet_category(id: Optional[_builtins.str] = None,
         type=pulumi.get(__ret__, 'type'),
         version=pulumi.get(__ret__, 'version'))
 def get_snippet_category_output(id: pulumi.Input[Optional[_builtins.str]] = None,
-                                name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                name: pulumi.Input[Optional[_builtins.str]] = None,
                                 opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetSnippetCategoryResult]:
     """
     SnippetCategory data source

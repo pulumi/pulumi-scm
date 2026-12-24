@@ -243,11 +243,11 @@ def get_qos_policy_rule(device: Optional[_builtins.str] = None,
         snippet=pulumi.get(__ret__, 'snippet'),
         target_rule=pulumi.get(__ret__, 'target_rule'),
         tfid=pulumi.get(__ret__, 'tfid'))
-def get_qos_policy_rule_output(device: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                               folder: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_qos_policy_rule_output(device: pulumi.Input[Optional[_builtins.str]] = None,
+                               folder: pulumi.Input[Optional[_builtins.str]] = None,
                                id: pulumi.Input[Optional[_builtins.str]] = None,
-                               name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                               snippet: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                               name: pulumi.Input[Optional[_builtins.str]] = None,
+                               snippet: pulumi.Input[Optional[_builtins.str]] = None,
                                opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetQosPolicyRuleResult]:
     """
     QosPolicyRule data source
