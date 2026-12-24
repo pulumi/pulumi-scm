@@ -149,10 +149,10 @@ def get_tcp_setting(device: Optional[_builtins.str] = None,
         snippet=pulumi.get(__ret__, 'snippet'),
         tcp=pulumi.get(__ret__, 'tcp'),
         tfid=pulumi.get(__ret__, 'tfid'))
-def get_tcp_setting_output(device: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                           folder: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_tcp_setting_output(device: pulumi.Input[Optional[_builtins.str]] = None,
+                           folder: pulumi.Input[Optional[_builtins.str]] = None,
                            id: pulumi.Input[Optional[_builtins.str]] = None,
-                           snippet: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                           snippet: pulumi.Input[Optional[_builtins.str]] = None,
                            opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetTcpSettingResult]:
     """
     TcpSetting data source

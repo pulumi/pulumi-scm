@@ -221,13 +221,13 @@ def get_device_list(device: Optional[_builtins.str] = None,
         snippet=pulumi.get(__ret__, 'snippet'),
         tfid=pulumi.get(__ret__, 'tfid'),
         total=pulumi.get(__ret__, 'total'))
-def get_device_list_output(device: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                           folder: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                           limit: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
-                           name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                           offset: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
-                           pagination: pulumi.Input[Optional[Optional[_builtins.bool]]] = None,
-                           snippet: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_device_list_output(device: pulumi.Input[Optional[_builtins.str]] = None,
+                           folder: pulumi.Input[Optional[_builtins.str]] = None,
+                           limit: pulumi.Input[Optional[_builtins.int]] = None,
+                           name: pulumi.Input[Optional[_builtins.str]] = None,
+                           offset: pulumi.Input[Optional[_builtins.int]] = None,
+                           pagination: pulumi.Input[Optional[_builtins.bool]] = None,
+                           snippet: pulumi.Input[Optional[_builtins.str]] = None,
                            opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetDeviceListResult]:
     """
     Retrieves a listing of config items.

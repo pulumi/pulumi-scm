@@ -303,11 +303,11 @@ def get_vlan_interface(device: Optional[_builtins.str] = None,
         snippet=pulumi.get(__ret__, 'snippet'),
         tfid=pulumi.get(__ret__, 'tfid'),
         vlan_tag=pulumi.get(__ret__, 'vlan_tag'))
-def get_vlan_interface_output(device: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                              folder: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_vlan_interface_output(device: pulumi.Input[Optional[_builtins.str]] = None,
+                              folder: pulumi.Input[Optional[_builtins.str]] = None,
                               id: pulumi.Input[Optional[_builtins.str]] = None,
-                              name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                              snippet: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                              name: pulumi.Input[Optional[_builtins.str]] = None,
+                              snippet: pulumi.Input[Optional[_builtins.str]] = None,
                               opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetVlanInterfaceResult]:
     """
     VlanInterface data source

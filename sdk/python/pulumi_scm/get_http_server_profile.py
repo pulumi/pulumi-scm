@@ -181,11 +181,11 @@ def get_http_server_profile(device: Optional[_builtins.str] = None,
         snippet=pulumi.get(__ret__, 'snippet'),
         tag_registration=pulumi.get(__ret__, 'tag_registration'),
         tfid=pulumi.get(__ret__, 'tfid'))
-def get_http_server_profile_output(device: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                   folder: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_http_server_profile_output(device: pulumi.Input[Optional[_builtins.str]] = None,
+                                   folder: pulumi.Input[Optional[_builtins.str]] = None,
                                    id: pulumi.Input[Optional[_builtins.str]] = None,
-                                   name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                   snippet: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                   name: pulumi.Input[Optional[_builtins.str]] = None,
+                                   snippet: pulumi.Input[Optional[_builtins.str]] = None,
                                    opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetHttpServerProfileResult]:
     """
     HttpServerProfile data source
